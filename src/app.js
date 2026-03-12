@@ -14,7 +14,7 @@ const app = express()
 app.use(cors())
 app.use(express.json())//middleware que permite parsear json en las solicitudes entrantes
 
-const port = process.env.PORT
+// const port = process.env.PORT
 
 
 conectar()
@@ -27,7 +27,8 @@ app.use ('/api', authroutes)
 
 app.use(express.static(path.join(__dirname, "../public")))
 
-app.listen(port, () => {
-    console.log(`saliendo por el puerto http://localhost:${port}`)
-})
+// app.listen(port, () => {
+//     console.log(`saliendo por el puerto http://localhost:${port}`)
+// })
 
+export default app;
